@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>CV de Louka Margaillan</title>
+ </head>
+ <body>
+  <h1>Louka Margaillan</h1>
+   <img src="photo_id.png" width="150">
+<head>
+
+
+<style>
+  body{
+    font-family: Bookman;
+    background-color:#f4f4f4;
+  }
+  h1{
+    color:#808000;
+  }
+  h2{
+    color:blue;
+  }
+</style>
+</head>
+
+  <p>
+    Email : ..........<br>
+    téléphone : 06 00 00 00 00<br>
+    ville : Gap 
+    </p>
+       éleve en 2nd Bac Pro CIEL, intéressé par le codage, l'informatique.
+    </p>
+    <h2>Formation</h2>
+    <ul>
+    <li> 2025-2028 : Bac Pro CIEL</li>
+    <li> 2025 : Brevet des collèges mention très bien</li>
+    </ul>
+    <h2> compétences</h2>
+    <ul>
+    <li>Installation réseau</li>
+    <li>Maintenance informatique</li>
+    <li>HTML(Bases)</li>
+    </ul>
+    <h2>Stages</h2>
+    <ul>
+      <li>Stage en entreprises (PFMP)</li>
+       <li> Centre de gestion de la fonction publique (Cdg)</li>
+       <li> Codis (pompier)</li>
+       <li> chambre de l'agriculture en informatique</li>
+      </ul>
+     </body>
+    </html>
